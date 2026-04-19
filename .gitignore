@@ -1,0 +1,18 @@
+bin/
+obj/
+node_modules/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build and test outputs
+TestResults/
+*.nupkg
+*.snupkg
+
+# Logs
+*.log
